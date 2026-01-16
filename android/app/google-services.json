@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "40220278610",
+    "project_id": "autism-b8ccb",
+    "storage_bucket": "autism-b8ccb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:40220278610:android:3b20724b7c17dd236e048b",
+        "android_client_info": {
+          "package_name": "com.example.niramay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3SnOqO9nw09xtGx0d6DfUpl5cO9T-Kp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
